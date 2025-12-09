@@ -19,7 +19,7 @@
             }
             base.Dispose(disposing);
         }
-
+        //codigo bien
         #region Windows Form Designer generated code
 
         /// <summary>
